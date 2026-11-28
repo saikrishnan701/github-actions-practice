@@ -1,4 +1,3 @@
-
 name: CICD
 
 on:
@@ -6,45 +5,25 @@ on:
 
 jobs:
   code:
-     runs-on: ubuntu-latest
-     steps:
-       - name: Clone the code 
-         run: echo "cloning the code"
-     build:
-     runs-on: ubuntu-latest
-     steps:
-       - name: Build using Docker
-         run: echo "Building the docker image"
-    test:
-      runs-on: ubuntu-latest
-      steps:
-        - name: Running test cases
-          run: echo "testing the app"
+    runs-on: ubuntu-latest
+    steps:
+      - name: Clone the code
+        run: echo "cloning the code"
 
-    deploy:
-      runs-on: ubuntu-latest
-      steps:
-        - name: deploying on the machine 
-          run: echo "deploying the code"
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build using Docker
+        run: echo "Building the docker image"
 
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Running test cases
+        run: echo "testing the app"
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Deploying on the machine
+        run: echo "deploying the code"
