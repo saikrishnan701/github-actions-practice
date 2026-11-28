@@ -12,7 +12,9 @@ jobs:
   # 1st-job (give indendation)
   
   say-hello:
+  # creates an ephemeral container with ubuntu running
    runs-on: ubuntu-latest
+  # that ephemeral container will have steps to execute, hence name those steps and use run:run has the command
    steps:
     - name: say hello to everyone
       run: echo "Hello Dosto"
