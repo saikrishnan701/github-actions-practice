@@ -11,6 +11,7 @@ jobs:
         run: echo "cloning the code"
 
   build:
+    needs: [code]
     runs-on: ubuntu-latest
     steps:
       - name: Build using Docker
