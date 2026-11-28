@@ -1,0 +1,36 @@
+# Workflow
+name: Hello
+
+# on tells when the workflow should run (Give indentation by tab)
+on:
+  workflow_dispatch:
+
+# Jobs tells what the workflow should do, there can be one or more than one jobs, hence we write jobs
+#job is an object so needs indedntation
+
+jobs:
+  # 1st-job (give indendation)
+  
+  say-hello:
+   runs-on: ubuntu-latest
+   steps:
+    - name: say hello to everyone
+      run: echo "Hello Dosto"
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
